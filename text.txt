@@ -1,0 +1,6 @@
+14-day-stress-challenge/
+├── index.html
+├── pdf/
+│   └── 14-day-stress-checklist.pdf
+├── audio/
+│   └── stress-relief-guide.mp3
